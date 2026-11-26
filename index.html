@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caxangá – O melhor da Pipa | Restaurante à beira-mar</title>
+<meta name="description" content="Restaurante Caxangá – O melhor da Pipa. Frutos do mar, pratos regionais e vista para o mar em Tibau do Sul/RN.">
+<meta name="theme-color" content="#0b1a3d">
+<link rel="icon" type="image/png" href="assets/img/logo.png">
+<link rel="apple-touch-icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ea;--ink:#14224a;--mut:#4d5778;--card:#fff;--line:#e3d6b8;--sea:#0b1a3d;--red:#c4202e;--sand:#f0e4c9;
+--hd:'Oswald','Arial Narrow',sans-serif;--bd:'Figtree','Segoe UI',sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1431;--ink:#f3ead6;--mut:#b6bdd2;--card:#132047;--line:#26386d;--sand:#16244f}}
+:root[data-theme="dark"]{--bg:#0b1431;--ink:#f3ead6;--mut:#b6bdd2;--card:#132047;--line:#26386d;--sand:#16244f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--bd)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sea);z-index:30}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--hd);font-weight:500;line-height:1.1;margin:0}
+h2{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:.01em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(11,26,61,.94);backdrop-filter:blur(8px);color:#f6eedb}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:500 1.3rem var(--hd);text-decoration:none}
+.brand img{width:40px;height:40px}
+nav{display:flex;gap:22px;font-size:.95rem}
+nav a{text-decoration:none;opacity:.9}nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+#bt{display:none;background:none;border:1px solid #f6eedb55;color:inherit;border-radius:8px;padding:7px 12px;font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd36a;outline-offset:3px}
+.hero{position:relative;min-height:calc(100svh - 64px);padding:0;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:var(--sea)}
+.hero .sl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s}
+.hero .sl.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,18,45,.55),rgba(8,18,45,.35) 45%,rgba(8,18,45,.8))}
+.hero .in{position:relative;z-index:2;padding:40px 14px;max-width:100%}
+.hero img.lg{width:150px;height:150px;margin:0 auto 22px;box-shadow:0 8px 30px #0006;border-radius:50%}
+.hero h1{font-size:clamp(1.2rem,5.4vw,3.6rem);white-space:nowrap;letter-spacing:.01em}
+.hero p{font-size:1.15rem;margin:16px auto 28px;max-width:540px;color:#f3ead6}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--red);color:#fff}.b2{border-color:#fff;color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.two p{color:var(--mut);max-width:56ch}
+.ph{border-radius:14px;overflow:hidden;background:var(--sand)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.tall{aspect-ratio:4/5}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:26px;padding-top:22px;border-top:2px solid var(--line)}
+.facts b{display:block;font:500 1.5rem var(--hd);color:var(--red)}
+.facts span{font-size:.92rem;color:var(--mut)}
+.dark{background:var(--sea);color:#f6eedb}
+.dark p{color:#cfd5e8}
+.hd2{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px;flex-wrap:wrap}
+.hd2 p{margin:6px 0 0;max-width:46ch}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid #f6eedb88;background:none;color:#fff;font-size:1.2rem;cursor:pointer;margin-left:8px}
+.car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.car article{flex:0 0 min(78vw,330px);scroll-snap-align:start}
+.car .ph{aspect-ratio:6/5;margin-bottom:14px}
+.car h3{font-size:1.45rem}.car .pr{color:#ffd36a;font:500 1.15rem var(--hd);margin:4px 0}
+.car p{font-size:.93rem;margin:0}
+.chef{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center}
+.chef .ph{aspect-ratio:4/5}
+.chef blockquote{margin:22px 0 0;padding-left:18px;border-left:4px solid var(--red);color:var(--mut)}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:26px 0 30px;padding-bottom:6px}
+.tabs button{flex:none;padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 1rem var(--hd);letter-spacing:.03em;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--red);border-color:var(--red);color:#fff}
+.mn{display:grid;grid-template-columns:5fr 4fr;gap:44px;align-items:start}
+.mn .ph{aspect-ratio:4/3;position:sticky;top:90px}
+.it{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px dashed var(--line)}
+.it div{flex:1}.it b{font:500 1.15rem var(--hd);letter-spacing:.02em}
+.it small{display:block;color:var(--mut);font-size:.86rem;line-height:1.35}
+.it em{font:500 1.15rem var(--hd);font-style:normal;color:var(--red);white-space:nowrap}
+.note{margin-top:18px;font-size:.88rem;color:var(--mut)}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:210px;gap:14px}
+.gal .ph{border-radius:12px}
+.gal .a{grid-column:span 4;grid-row:span 2}.gal .b{grid-column:span 2}.gal .c{grid-column:span 3}.gal .d{grid-column:span 3}
+.live{position:relative;min-height:440px;display:grid;align-items:end;color:#fff;padding:0;background:var(--sea)}
+.live img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.live::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,18,45,.92),rgba(8,18,45,.1) 70%)}
+.live .wrap{position:relative;z-index:2;padding-bottom:48px}
+.live p{max-width:50ch;margin:10px 0 0;color:#eee}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{font-size:1.5rem;margin-bottom:8px}.card p{margin:0 0 14px;color:var(--mut)}
+footer{background:var(--sea);color:#cfd5e8;text-align:center;padding:40px 22px calc(40px + env(safe-area-inset-bottom,0px));font-size:.92rem}
+footer img{width:76px;height:76px;margin:0 auto 12px}
+@media(max-width:820px){
+section{padding:60px 0}
+nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--sea);padding:8px 22px 18px}
+nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid #ffffff1a}
+#bt{display:block}
+.two,.chef,.mn,.ct{grid-template-columns:1fr;gap:30px}
+.mn .ph{position:static}
+.two .tall{order:-1;max-height:480px}
+.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.gal .a{grid-column:span 2}.gal .b,.gal .c,.gal .d{grid-column:span 1;grid-row:span 1}
+.arrows{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .sl{transition:none}.btn{transition:none}}
+.chefname{display:inline-block;color:#fff;font:600 clamp(1.6rem,5vw,2.4rem) var(--hd);letter-spacing:.07em;margin-bottom:20px;padding-bottom:10px;border-bottom:3px solid #fff;text-shadow:0 2px 14px rgba(255,255,255,.28)}
+.live{min-height:520px}.lv{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;padding-top:60px}
+.djph{flex:0 0 min(300px,36%);aspect-ratio:3/4;border:3px solid #ffffffcc;box-shadow:0 14px 40px #0008}.djph img{object-position:center 40%}
+@media(max-width:820px){.lv{flex-direction:column;align-items:flex-start}.djph{flex:none;width:min(300px,80%)}}
+.gal{grid-template-columns:repeat(6,1fr);grid-auto-rows:220px}
+.gal .a{grid-column:span 4;grid-row:span 2}.gal .b{grid-column:span 2;grid-row:span 1}
+.addr{margin-top:20px;display:grid;grid-template-columns:1fr 1.4fr;gap:26px;align-items:stretch;padding:0;overflow:hidden}
+.addr>div{padding:26px}.addr iframe{width:100%;min-height:300px;height:100%;border:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rev{background:var(--sand);padding-top:56px}
+.rv-fly{max-width:1000px;margin:0 auto 34px;border-radius:14px;overflow:hidden;box-shadow:0 14px 40px #0b1a3d33}
+.rv-fly img{width:100%;height:auto}
+.rv-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;max-width:1000px;margin:0 auto}
+.rv-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px}
+.rv-card h3{font-size:1.7rem;letter-spacing:.01em;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.rv-card h4{font:500 1.05rem var(--hd);letter-spacing:.05em;text-transform:uppercase;color:var(--red);margin:14px 0 4px}
+.rv-card ul{margin:0;padding-left:18px;font-size:.95rem;line-height:1.5;color:var(--mut)}
+.rv-music{display:flex;flex-direction:column}
+.rv-music p{margin:10px 0 0;color:var(--mut)}.rv-music em{display:block;font-style:normal;font-size:.92rem}
+.rv-music b{display:block;font:500 1.6rem var(--hd);letter-spacing:.02em;color:var(--ink)}
+.rv-btn{margin-top:auto;text-align:center;line-height:1.25;padding-top:14px;padding-bottom:14px}
+.rv-music p+p{margin-bottom:26px}
+.rv-btn small{display:block;font-weight:500;font-size:.9rem}
+@media(max-width:820px){.rv-grid{grid-template-columns:1fr}.addr{grid-template-columns:1fr}.addr iframe{min-height:260px}
+.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.gal .a{grid-column:span 2;grid-row:span 1}.gal .b{grid-column:span 1}}
+@media(min-width:821px) and (max-width:1000px){.rv-grid{grid-template-columns:1fr 1fr}.rv-music{grid-column:span 2}}
+
+/* Réveillon: paleta do site (azul-marinho, creme, vermelho) */
+.rev{background:var(--sea);color:#f3ead6;position:relative}
+.rev .sr{color:#f6eedb}
+.rev .rv-fly{box-shadow:0 14px 40px #0008;border:1px solid #f6eedb26}
+.rev .rv-card{background:#fbf6ea;border:1px solid #e3d6b8;color:#14224a}
+.rev .rv-card h3{color:#14224a;border-bottom:2px solid #c9a24b}
+.rev .rv-card h4{color:#a8782a}
+.rev .rv-card ul,.rev .rv-music p,.rev .rv-music em{color:#3b4468}
+.rev .rv-music b{color:#14224a}
+.rev .rv-btn{background:linear-gradient(135deg,#e9c66a,#c9a24b);color:#14224a;border-color:transparent;box-shadow:0 6px 16px #0003}
+.b3{background:#ffd36a;color:#14224a}
+.menu-cta{margin-top:34px;text-align:center}.menu-cta p{margin:0 0 12px;font-size:.92rem;color:#cfd5e8;opacity:.7;letter-spacing:.02em}.menu-cta .btn{padding:11px 24px;font-size:.95rem}
+
+
+/* Carrossel O ambiente */
+#ambiente{--h:clamp(300px,44svh,500px)}
+.amb-hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.amb-hd p{margin:12px 0 30px}
+.amb-arrows{margin-bottom:30px}
+.amb-arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);background:none;color:var(--ink);font-size:1.2rem;cursor:pointer;margin-left:8px}
+.amb-car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:0 22px 14px;scroll-padding:0 22px;scrollbar-width:thin;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.amb-car:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.amb-car figure{flex:none;height:var(--h);max-width:calc(100vw - 56px);margin:0;border-radius:16px;overflow:hidden;scroll-snap-align:start;background:var(--sand)}
+.amb-car img{width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none}
+.amb-car.drag{scroll-snap-type:none;cursor:grabbing}
+@media(max-width:820px){.amb-arrows{display:none}.amb-hd p{margin-bottom:22px}}
+/* Seletor de idioma (pílula branca + borda azul-marinho da paleta) */
+header .wrap{gap:14px}
+.lang{display:flex;align-items:center;gap:4px;background:#26386d;border:1px solid #f6eedb33;border-radius:999px;padding:5px 9px;box-shadow:0 2px 10px #0004;flex:none}
+.lang button{display:block;padding:3px;border:3px solid transparent;border-radius:12px;background:none;cursor:pointer;line-height:0;transition:border-color .2s}
+.lang button svg{width:36px;height:25px;border-radius:5px;display:block}
+.lang button[aria-pressed="true"]{border-color:#f6eedb}
+.lang button:not([aria-pressed="true"]):hover{border-color:#f6eedb55}
+.lang button:focus-visible{outline:3px solid #ffd36a;outline-offset:2px}
+html[lang^="en"] .hero h1,html[lang^="es"] .hero h1{font-size:clamp(1.05rem,4.9vw,3.4rem)}
+@media(max-width:820px){.lang{order:2;margin-left:auto}#bt{order:3}}
+@media(max-width:420px){
+header .wrap{gap:8px}
+.lang{padding:4px 6px;gap:2px}
+.lang button{padding:2px;border-width:2px;border-radius:9px}
+.lang button svg{width:26px;height:18px;border-radius:3px}
+.brand{font-size:1.12rem;gap:7px}.brand img{width:34px;height:34px}
+#bt{padding:6px 10px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#topo"><img src="assets/img/logo.png" alt="">Caxangá</a>
+<button id="bt" aria-expanded="false" aria-controls="nv">Menu</button>
+<nav id="nv"><a href="#reveillon">Réveillon 2027</a><a href="#restaurante">Restaurante</a><a href="#chefes">Chefes da casa</a><a href="#ambiente">Ambiente</a><a href="#contato">Contato</a></nav>
+<div class="lang" role="group" aria-label="Idioma / Language / Idioma"><button type="button" data-lang="pt" aria-pressed="true" aria-label="Português"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#009c3b"/><path d="M30 5 55 21 30 37 5 21z" fill="#ffdf00"/><circle cx="30" cy="21" r="8.5" fill="#002776"/></svg></button><button type="button" data-lang="en" aria-pressed="false" aria-label="English"><svg viewBox="0 0 60 42" aria-hidden="true"><rect y="0.000" width="60" height="3.231" fill="#b22234"/><rect y="3.231" width="60" height="3.231" fill="#fff"/><rect y="6.462" width="60" height="3.231" fill="#b22234"/><rect y="9.692" width="60" height="3.231" fill="#fff"/><rect y="12.923" width="60" height="3.231" fill="#b22234"/><rect y="16.154" width="60" height="3.231" fill="#fff"/><rect y="19.385" width="60" height="3.231" fill="#b22234"/><rect y="22.615" width="60" height="3.231" fill="#fff"/><rect y="25.846" width="60" height="3.231" fill="#b22234"/><rect y="29.077" width="60" height="3.231" fill="#fff"/><rect y="32.308" width="60" height="3.231" fill="#b22234"/><rect y="35.538" width="60" height="3.231" fill="#fff"/><rect y="38.769" width="60" height="3.231" fill="#b22234"/><rect width="26" height="22.6" fill="#3c3b6e"/><circle cx="3.5" cy="2.6" r=".7" fill="#fff"/><circle cx="8.1" cy="2.6" r=".7" fill="#fff"/><circle cx="12.7" cy="2.6" r=".7" fill="#fff"/><circle cx="17.3" cy="2.6" r=".7" fill="#fff"/><circle cx="21.9" cy="2.6" r=".7" fill="#fff"/><circle cx="5.8" cy="5.9" r=".7" fill="#fff"/><circle cx="10.4" cy="5.9" r=".7" fill="#fff"/><circle cx="15.0" cy="5.9" r=".7" fill="#fff"/><circle cx="19.6" cy="5.9" r=".7" fill="#fff"/><circle cx="3.5" cy="9.2" r=".7" fill="#fff"/><circle cx="8.1" cy="9.2" r=".7" fill="#fff"/><circle cx="12.7" cy="9.2" r=".7" fill="#fff"/><circle cx="17.3" cy="9.2" r=".7" fill="#fff"/><circle cx="21.9" cy="9.2" r=".7" fill="#fff"/><circle cx="5.8" cy="12.5" r=".7" fill="#fff"/><circle cx="10.4" cy="12.5" r=".7" fill="#fff"/><circle cx="15.0" cy="12.5" r=".7" fill="#fff"/><circle cx="19.6" cy="12.5" r=".7" fill="#fff"/><circle cx="3.5" cy="15.8" r=".7" fill="#fff"/><circle cx="8.1" cy="15.8" r=".7" fill="#fff"/><circle cx="12.7" cy="15.8" r=".7" fill="#fff"/><circle cx="17.3" cy="15.8" r=".7" fill="#fff"/><circle cx="21.9" cy="15.8" r=".7" fill="#fff"/></svg></button><button type="button" data-lang="es" aria-pressed="false" aria-label="Español"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#aa151b"/><rect y="10.5" width="60" height="21" fill="#f1bf00"/></svg></button></div>
+</div></header>
+
+<section class="hero" id="topo">
+<div class="sl on" style="background-image:url(assets/img/img-02.jpg)"></div>
+<div class="sl" style="background-image:url(assets/img/img-03.jpg)"></div>
+<div class="sl" style="background-image:url(assets/img/img-04.jpg)"></div>
+<div class="in">
+<h1>É pé na areia, é o melhor da Pipa!</h1>
+<p>Restaurante à beira-mar na praia da Pipa, no Rio Grande do Norte. Culinária Regional e Marítima.</p>
+<div class="btns"><a class="btn b3" href="#reveillon">Réveillon 2027</a><a class="btn b1" href="#chefes">Ver os pratos</a><a class="btn b2" href="https://wa.me/5584991410304?text=Olá%21%20Gostaria%20de%20reservar%20uma%20mesa%20no%20Caxangá." target="_blank" rel="noopener">Reservar mesa</a></div>
+</div></section>
+
+<section class="rev" id="reveillon"><div class="wrap">
+<h2 class="sr">Réveillon 2027</h2>
+<div class="rv-fly"><img src="assets/img/img-05.jpg" alt="Réveillon 2027 no Caxangá: música ao vivo, open bar e open food, com banda Prime e DJ Centurion" loading="lazy"></div>
+<div class="rv-grid">
+<div class="rv-card"><h3>Open Food</h3>
+<h4>Entradas</h4><ul><li>Cestinha de tapioca</li><li>Camarão ao alho e óleo</li><li>Lula à dorê</li><li>Bruschetta de camarão</li><li>Ceviche de peixe</li></ul>
+<h4>Principais</h4><ul><li>Picanha na brasa</li><li>Peixe ao molho de tucupi</li><li>Moqueca de peixe</li><li>Risoto de frutos do mar</li><li>Massas especiais</li></ul>
+<h4>Acompanhamentos</h4><ul><li>Arroz de coco</li><li>Farofa da casa</li><li>Legumes grelhados</li><li>Saladas variadas</li></ul>
+<h4>Saladas</h4><ul><li>Salada verde</li><li>Salada de grãos</li><li>Salada caprese</li></ul>
+<h4>Sobremesas</h4><ul><li>Panna cotta de maracujá</li><li>Brownie</li></ul></div>
+<div class="rv-card"><h3>Open Bar</h3>
+<h4>Drinks</h4><ul><li>Caipirinha tradicional</li><li>Mojito</li><li>Aperol Spritz</li><li>Gin tônica</li><li>Negroni</li></ul>
+<h4>Chopp</h4><ul><li>Pilsen</li><li>IPA</li></ul>
+<h4>Vinhos</h4><ul><li>Tinto branco</li><li>Tinto suave</li><li>Espumante</li></ul>
+<h4>Cervejas</h4><ul><li>Heineken</li><li>Stella Artois</li><li>Skol</li><li>Amstel</li></ul></div>
+<div class="rv-card rv-music"><h3>Música ao vivo</h3>
+<p><em>melhores flashback 80 e 90 com:</em><b>Banda Prime</b></p>
+<p><em>melhores brasileiradas com:</em><b>DJ Centurion</b></p>
+<a class="btn b1 rv-btn" href="https://wa.me/5584991410304?text=Olá%21%20Quero%20reservar%20mesa%20para%20o%20Réveillon%202027%20no%20Caxangá." target="_blank" rel="noopener">Faça sua reserva<small>+55 84 99141-0304</small></a></div>
+</div></div></section>
+
+<section id="restaurante"><div class="wrap two">
+<div><h2>Mesas sobre o mar, no coração da Pipa</h2>
+<p>De frente para o mar, o Caxangá se tornou ponto de encontro de quem gosta de sentir o tempo passar entre o almoço e o pôr do sol sobre a baía. A cada dia, a paisagem muda, a luz cai sobre a água e a história do lugar continua sendo escrita na mesa, bem perto do oceano.</p>
+<div class="facts"><div><b>Vista para o mar</b><span>Salão aberto sobre a praia</span></div><div><b>Música ao vivo</b><span>Para jantar com trilha sonora</span></div></div></div>
+<div class="ph tall"><img src="assets/img/img-06.jpg" alt="Placa do Restaurante Caxangá, o melhor da Pipa, com o mar ao fundo" loading="lazy"></div>
+</div></section>
+
+<section class="dark" id="chefes"><div class="wrap">
+<div class="hd2"><div><h2>Chefes da casa</h2><p>Os pratos mais pedidos do Caxangá.</p></div>
+<div class="arrows"><button id="pv" aria-label="Anterior">‹</button><button id="nx" aria-label="Próximo">›</button></div></div>
+<div class="car" id="car">
+<article><div class="ph"><img src="assets/img/img-07.jpg" alt="Polvo grelhado com batata frita e salada" loading="lazy" style="object-position:center 62%"></div><h3>Polvo grelhado</h3><p>Polvo grelhado na brasa, finalizado com ervas. Acompanha batata frita e salada de alface, cenoura e cebola.</p></article>
+<article><div class="ph"><img src="assets/img/img-08.jpg" alt="Anéis de lula empanados, camarões e polvo na tábua" loading="lazy" style="object-position:center 50%"></div><h3>Lula, camarão e polvo</h3><p>Anéis de lula empanados, camarões grelhados e polvo, servidos juntos na tábua de madeira.</p></article>
+<article><div class="ph"><img src="assets/img/img-09.jpg" alt="Moqueca de camarão com arroz branco e pirão" loading="lazy" style="object-position:center 68%"></div><h3>Moqueca de camarão</h3><p>Camarões em molho de moqueca com batata, servida na panela de barro. Acompanha arroz branco e pirão.</p></article>
+<article><div class="ph"><img src="assets/img/img-10.jpg" alt="Filé mignon com molho de cogumelos" loading="lazy" style="object-position:center 58%"></div><h3>Filé mignon ao molho</h3><p>Filé mignon grelhado coberto com molho e cogumelos, finalizado com alecrim e pimenta.</p></article>
+<article><div class="ph"><img src="assets/img/img-11.jpg" alt="Camarão ao creme servido no abacaxi" loading="lazy" style="object-position:center 38%"></div><h3>Camarão no abacaxi</h3><p>Camarões ao creme servidos dentro do abacaxi, com folhas verdes e batata palha.</p></article>
+</div>
+<div class="menu-cta"><p>Acesse o cardápio completo</p><a class="btn b1" href="https://drive.google.com/file/d/18-NeGk2T3xY6gHRI-ZU1kwe6VkB1IICQ/view?usp=sharing" target="_blank" rel="noopener">Ver cardápio completo</a></div></div></section>
+
+<section class="dark" id="chef"><div class="wrap chef">
+<div class="ph"><img src="assets/img/img-12.jpg" alt="Chef Antônio Pedro, do Restaurante Caxangá" loading="lazy"></div>
+<div><div class="chefname">CHEF ANTÔNIO PEDRO</div><p style="font-size:1.25rem;line-height:1.6;max-width:54ch;color:#e6eaf5">À frente da cozinha do Restaurante Caxangá, o chef Antônio Pedro cria combinações de sabores que valorizam a culinária marítima e regional, reunindo ingredientes marcantes para celebrar a riqueza do litoral e do Nordeste.</p></div>
+</div></section>
+
+
+
+<section id="ambiente"><div class="wrap">
+<div class="amb-hd"><div><h2>O ambiente</h2>
+<p style="color:var(--mut);max-width:54ch">Madeira, lampiões de palha e o oceano de um lado a outro do salão.</p></div><div class="amb-arrows"><button id="ambPv" aria-label="Anterior">‹</button><button id="ambNx" aria-label="Próximo">›</button></div></div>
+<div class="amb-car" id="ambCar" role="region" tabindex="0" aria-label="Fotos do ambiente"><figure style="aspect-ratio:825/1100"><img src="assets/img/img-13.jpg" alt="Vista aérea da praia com o restaurante sobre a areia e o mar de águas claras" width="825" height="1100" loading="lazy" draggable="false" style="object-position:50% 50%"></figure><figure style="aspect-ratio:614/1100"><img src="assets/img/img-14.jpg" alt="Brinde com chopes à mesa, com o mar ao fundo" width="614" height="1100" loading="lazy" draggable="false" style="object-position:50% 50%"></figure><figure style="aspect-ratio:614/1100"><img src="assets/img/img-15.jpg" alt="Casal à mesa no fim da tarde, com bandeirinhas e lanchas no mar" width="614" height="1100" loading="lazy" draggable="false" style="object-position:50% 50%"></figure><figure style="aspect-ratio:613/1100"><img src="assets/img/img-16.jpg" alt="Pôr do sol sobre a baía visto das mesas do restaurante" width="613" height="1100" loading="lazy" draggable="false" style="object-position:50% 50%"></figure><figure style="aspect-ratio:614/1100"><img src="assets/img/img-17.jpg" alt="Placa do Caxangá à noite, com lampiões acesos e lua sobre o mar" width="614" height="1100" loading="lazy" draggable="false" style="object-position:50% 50%"></figure><figure style="aspect-ratio:614/1100"><img src="assets/img/img-18.jpg" alt="Restaurante sobre a praia à noite, com o salão iluminado" width="614" height="1100" loading="lazy" draggable="false" style="object-position:50% 50%"></figure><figure style="aspect-ratio:1242/686"><img src="assets/img/img-19.jpg" alt="Salão do restaurante cheio à noite, com mesas de toalha branca e lampiões" width="1242" height="686" loading="lazy" draggable="false" style="object-position:35% 50%"></figure><figure style="aspect-ratio:1242/681"><img src="assets/img/img-20.jpg" alt="Balcão do bar com clientes e lâmpadas penduradas em cordas" width="1242" height="681" loading="lazy" draggable="false" style="object-position:50% 50%"></figure><figure style="aspect-ratio:1242/686"><img src="assets/img/img-21.jpg" alt="Garçom levando a bandeja de porções à mesa" width="1242" height="686" loading="lazy" draggable="false" style="object-position:62% 50%"></figure></div>
+</div></section>
+
+
+<section id="contato"><div class="wrap">
+<h2>Venha ao Caxangá</h2>
+<p style="color:var(--mut);margin-top:12px">Praia da Pipa, Tibau do Sul – RN. O restaurante fica de frente para o mar.</p>
+<div class="ct">
+<div class="card"><h3>Reservar mesa</h3><p>Reserve pelo WhatsApp do restaurante para garantir lugar com vista para o mar.</p><a class="btn b1" href="https://wa.me/5584991410304?text=Olá%21%20Gostaria%20de%20reservar%20uma%20mesa%20no%20Caxangá." target="_blank" rel="noopener">Reservar mesa no WhatsApp</a></div>
+<div class="card"><h3>Redes sociais</h3><p>Fotos, novidades e promoções do Caxangá.</p><a class="btn b1" href="https://www.instagram.com/restaurantecaxanga/" target="_blank" rel="noopener">Instagram @restaurantecaxanga</a></div>
+</div>
+<div class="card addr"><div><h3>Endereço</h3><p>Largo São Sebastião, 12, Tibau do Sul - RN, 59178-000</p><a class="btn b1" href="https://www.google.com/maps/search/?api=1&amp;query=Largo+S%C3%A3o+Sebasti%C3%A3o,+12,+Tibau+do+Sul+-+RN,+59178-000" target="_blank" rel="noopener">Abrir no Google Maps</a></div>
+<iframe title="Mapa do Restaurante Caxangá na Praia da Pipa" src="https://www.google.com/maps?q=Largo+S%C3%A3o+Sebasti%C3%A3o,+12,+Tibau+do+Sul+-+RN,+59178-000&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</div></section>
+
+<footer><img src="assets/img/logo.png" alt="">Caxangá, o melhor da Pipa · Praia da Pipa, Tibau do Sul – RN</footer>
+
+<script>
+const sl=[...document.querySelectorAll('.hero .sl')];let s=0;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{sl[s].classList.remove('on');s=(s+1)%sl.length;sl[s].classList.add('on')},5500);
+const car=document.getElementById('car');
+document.getElementById('nx').onclick=()=>car.scrollBy({left:350,behavior:'smooth'});
+document.getElementById('pv').onclick=()=>car.scrollBy({left:-350,behavior:'smooth'});
+const bt=document.getElementById('bt'),nv=document.getElementById('nv');
+bt.onclick=()=>{const o=nv.classList.toggle('open');bt.setAttribute('aria-expanded',o)};
+nv.querySelectorAll('a').forEach(a=>a.onclick=()=>{nv.classList.remove('open');bt.setAttribute('aria-expanded',false)});
+</script>
+<script>
+/* Tradução PT / EN / ES */
+(function(){
+var D={"T": {"Caxangá – O melhor da Pipa | Restaurante à beira-mar": ["Caxangá – The best of Pipa | Beachfront restaurant", "Caxangá – Lo mejor de Pipa | Restaurante frente al mar"], "Réveillon 2027": ["New Year's Eve 2027", "Fin de Año 2027"], "Restaurante": ["Restaurant", "Restaurante"], "Chefes da casa": ["House specialties", "Especialidades de la casa"], "Ambiente": ["Atmosphere", "Ambiente"], "Contato": ["Contact", "Contacto"], "É pé na areia, é o melhor da Pipa!": ["Toes in the sand, the best of Pipa!", "¡Pies en la arena, lo mejor de Pipa!"], "Restaurante à beira-mar na praia da Pipa, no Rio Grande do Norte. Culinária Regional e Marítima.": ["Beachfront restaurant on Pipa beach, in Rio Grande do Norte. Regional and seafood cuisine.", "Restaurante frente al mar en la playa de Pipa, en Rio Grande do Norte. Cocina regional y marítima."], "Ver os pratos": ["See the dishes", "Ver los platos"], "Reservar mesa": ["Book a table", "Reservar mesa"], "Réveillon 2027 no Caxangá: música ao vivo, open bar e open food, com banda Prime e DJ Centurion": ["New Year's Eve 2027 at Caxangá: live music, open bar and open food, with Banda Prime and DJ Centurion", "Fin de Año 2027 en Caxangá: música en vivo, open bar y open food, con Banda Prime y DJ Centurion"], "Entradas": ["Starters", "Entradas"], "Cestinha de tapioca": ["Tapioca basket", "Cestita de tapioca"], "Camarão ao alho e óleo": ["Garlic and oil shrimp", "Camarones al ajillo"], "Lula à dorê": ["Golden-fried squid", "Calamares a la romana"], "Bruschetta de camarão": ["Shrimp bruschetta", "Bruschetta de camarones"], "Ceviche de peixe": ["Fish ceviche", "Ceviche de pescado"], "Principais": ["Main courses", "Platos principales"], "Picanha na brasa": ["Grilled picanha", "Picanha a las brasas"], "Peixe ao molho de tucupi": ["Fish in tucupi sauce", "Pescado en salsa de tucupí"], "Moqueca de peixe": ["Fish moqueca", "Moqueca de pescado"], "Risoto de frutos do mar": ["Seafood risotto", "Risotto de mariscos"], "Massas especiais": ["Special pastas", "Pastas especiales"], "Acompanhamentos": ["Sides", "Acompañamientos"], "Arroz de coco": ["Coconut rice", "Arroz de coco"], "Farofa da casa": ["House farofa", "Farofa de la casa"], "Legumes grelhados": ["Grilled vegetables", "Verduras a la parrilla"], "Saladas variadas": ["Assorted salads", "Ensaladas variadas"], "Saladas": ["Salads", "Ensaladas"], "Salada verde": ["Green salad", "Ensalada verde"], "Salada de grãos": ["Grain salad", "Ensalada de granos"], "Salada caprese": ["Caprese salad", "Ensalada caprese"], "Sobremesas": ["Desserts", "Postres"], "Panna cotta de maracujá": ["Passion fruit panna cotta", "Panna cotta de maracuyá"], "Caipirinha tradicional": ["Traditional caipirinha", "Caipirinha tradicional"], "Gin tônica": ["Gin and tonic", "Gin tonic"], "Chopp": ["Draft beer", "Cerveza de barril"], "Vinhos": ["Wines", "Vinos"], "Tinto branco": ["Red and white", "Tinto y blanco"], "Tinto suave": ["Smooth red", "Tinto suave"], "Espumante": ["Sparkling wine", "Espumante"], "Cervejas": ["Beers", "Cervezas"], "Música ao vivo": ["Live music", "Música en vivo"], "melhores flashback 80 e 90 com:": ["the best 80s and 90s flashback with:", "los mejores flashback de los 80 y 90 con:"], "melhores brasileiradas com:": ["the best Brazilian hits with:", "los mejores éxitos brasileños con:"], "Faça sua reserva": ["Make your reservation", "Haz tu reserva"], "Mesas sobre o mar, no coração da Pipa": ["Tables over the sea, in the heart of Pipa", "Mesas sobre el mar, en el corazón de Pipa"], "De frente para o mar, o Caxangá se tornou ponto de encontro de quem gosta de sentir o tempo passar entre o almoço e o pôr do sol sobre a baía. A cada dia, a paisagem muda, a luz cai sobre a água e a história do lugar continua sendo escrita na mesa, bem perto do oceano.": ["Facing the sea, Caxangá has become a meeting point for those who love to feel time pass between lunch and the sunset over the bay. Every day the landscape changes, the light falls on the water, and the story of the place keeps being written at the table, right next to the ocean.", "Frente al mar, Caxangá se convirtió en punto de encuentro de quienes disfrutan ver pasar el tiempo entre el almuerzo y la puesta de sol sobre la bahía. Cada día el paisaje cambia, la luz cae sobre el agua y la historia del lugar sigue escribiéndose en la mesa, muy cerca del océano."], "Vista para o mar": ["Sea view", "Vista al mar"], "Salão aberto sobre a praia": ["Open dining room over the beach", "Salón abierto sobre la playa"], "Para jantar com trilha sonora": ["Dinner with a soundtrack", "Para cenar con banda sonora"], "Placa do Restaurante Caxangá, o melhor da Pipa, com o mar ao fundo": ["Sign of Restaurante Caxangá, the best of Pipa, with the sea in the background", "Letrero del Restaurante Caxangá, lo mejor de Pipa, con el mar al fondo"], "Os pratos mais pedidos do Caxangá.": ["Caxangá's most ordered dishes.", "Los platos más pedidos de Caxangá."], "Anterior": ["Previous", "Anterior"], "Próximo": ["Next", "Siguiente"], "Polvo grelhado com batata frita e salada": ["Grilled octopus with fries and salad", "Pulpo a la parrilla con papas fritas y ensalada"], "Polvo grelhado": ["Grilled octopus", "Pulpo a la parrilla"], "Polvo grelhado na brasa, finalizado com ervas. Acompanha batata frita e salada de alface, cenoura e cebola.": ["Octopus grilled over the coals, finished with herbs. Served with fries and a lettuce, carrot and onion salad.", "Pulpo a las brasas, terminado con hierbas. Acompañado de papas fritas y ensalada de lechuga, zanahoria y cebolla."], "Anéis de lula empanados, camarões e polvo na tábua": ["Breaded squid rings, shrimp and octopus on a board", "Anillas de calamar empanizadas, camarones y pulpo en tabla"], "Lula, camarão e polvo": ["Squid, shrimp and octopus", "Calamar, camarones y pulpo"], "Anéis de lula empanados, camarões grelhados e polvo, servidos juntos na tábua de madeira.": ["Breaded squid rings, grilled shrimp and octopus, served together on a wooden board.", "Anillas de calamar empanizadas, camarones a la parrilla y pulpo, servidos juntos en una tabla de madera."], "Moqueca de camarão com arroz branco e pirão": ["Shrimp moqueca with white rice and pirão", "Moqueca de camarones con arroz blanco y pirão"], "Moqueca de camarão": ["Shrimp moqueca", "Moqueca de camarones"], "Camarões em molho de moqueca com batata, servida na panela de barro. Acompanha arroz branco e pirão.": ["Shrimp in moqueca sauce with potato, served in a clay pot. Comes with white rice and pirão.", "Camarones en salsa de moqueca con papa, servida en cazuela de barro. Acompañada de arroz blanco y pirão."], "Filé mignon com molho de cogumelos": ["Filet mignon with mushroom sauce", "Filet mignon con salsa de champiñones"], "Filé mignon ao molho": ["Filet mignon in sauce", "Filet mignon en salsa"], "Filé mignon grelhado coberto com molho e cogumelos, finalizado com alecrim e pimenta.": ["Grilled filet mignon covered with sauce and mushrooms, finished with rosemary and pepper.", "Filet mignon a la parrilla cubierto con salsa y champiñones, terminado con romero y pimienta."], "Camarão ao creme servido no abacaxi": ["Creamy shrimp served in a pineapple", "Camarones a la crema servidos en piña"], "Camarão no abacaxi": ["Shrimp in pineapple", "Camarones en piña"], "Camarões ao creme servidos dentro do abacaxi, com folhas verdes e batata palha.": ["Creamy shrimp served inside the pineapple, with green leaves and shoestring potatoes.", "Camarones a la crema servidos dentro de la piña, con hojas verdes y papas paja."], "Acesse o cardápio completo": ["Check out the full menu", "Accede al menú completo"], "Ver cardápio completo": ["View full menu", "Ver menú completo"], "Chef Antônio Pedro, do Restaurante Caxangá": ["Chef Antônio Pedro, of Restaurante Caxangá", "El chef Antônio Pedro, del Restaurante Caxangá"], "CHEF ANTÔNIO PEDRO": ["CHEF ANTÔNIO PEDRO", "CHEF ANTÔNIO PEDRO"], "À frente da cozinha do Restaurante Caxangá, o chef Antônio Pedro cria combinações de sabores que valorizam a culinária marítima e regional, reunindo ingredientes marcantes para celebrar a riqueza do litoral e do Nordeste.": ["Leading the kitchen at Restaurante Caxangá, chef Antônio Pedro creates flavor combinations that highlight seafood and regional cuisine, bringing together standout ingredients to celebrate the richness of the coast and the Northeast.", "Al frente de la cocina del Restaurante Caxangá, el chef Antônio Pedro crea combinaciones de sabores que valoran la cocina marítima y regional, reuniendo ingredientes destacados para celebrar la riqueza del litoral y del Nordeste."], "O ambiente": ["The atmosphere", "El ambiente"], "Madeira, lampiões de palha e o oceano de um lado a outro do salão.": ["Wood, straw lanterns and the ocean from one side of the dining room to the other.", "Madera, faroles de paja y el océano de un lado a otro del salón."], "Fotos do ambiente": ["Photos of the atmosphere", "Fotos del ambiente"], "Vista aérea da praia com o restaurante sobre a areia e o mar de águas claras": ["Aerial view of the beach with the restaurant on the sand and the clear sea", "Vista aérea de la playa con el restaurante sobre la arena y el mar de aguas claras"], "Brinde com chopes à mesa, com o mar ao fundo": ["Toast with draft beers at the table, with the sea in the background", "Brindis con cervezas en la mesa, con el mar al fondo"], "Casal à mesa no fim da tarde, com bandeirinhas e lanchas no mar": ["Couple at the table in the late afternoon, with bunting and boats on the sea", "Pareja en la mesa al final de la tarde, con banderines y lanchas en el mar"], "Pôr do sol sobre a baía visto das mesas do restaurante": ["Sunset over the bay seen from the restaurant tables", "Puesta de sol sobre la bahía vista desde las mesas del restaurante"], "Placa do Caxangá à noite, com lampiões acesos e lua sobre o mar": ["Caxangá sign at night, with lit lanterns and the moon over the sea", "Letrero del Caxangá de noche, con faroles encendidos y la luna sobre el mar"], "Restaurante sobre a praia à noite, com o salão iluminado": ["Restaurant on the beach at night, with the dining room lit up", "Restaurante sobre la playa de noche, con el salón iluminado"], "Salão do restaurante cheio à noite, com mesas de toalha branca e lampiões": ["Restaurant dining room full at night, with white-tablecloth tables and lanterns", "Salón del restaurante lleno de noche, con mesas de mantel blanco y faroles"], "Balcão do bar com clientes e lâmpadas penduradas em cordas": ["Bar counter with guests and bulbs hanging from ropes", "Barra del bar con clientes y bombillas colgadas de cuerdas"], "Garçom levando a bandeja de porções à mesa": ["Waiter carrying a tray of dishes to the table", "Mesero llevando la bandeja con porciones a la mesa"], "Venha ao Caxangá": ["Come to Caxangá", "Ven al Caxangá"], "Praia da Pipa, Tibau do Sul – RN. O restaurante fica de frente para o mar.": ["Pipa Beach, Tibau do Sul – RN. The restaurant faces the sea.", "Playa de Pipa, Tibau do Sul – RN. El restaurante está frente al mar."], "Reserve pelo WhatsApp do restaurante para garantir lugar com vista para o mar.": ["Book through the restaurant's WhatsApp to secure a spot with a sea view.", "Reserva por el WhatsApp del restaurante para asegurar un lugar con vista al mar."], "Reservar mesa no WhatsApp": ["Book a table on WhatsApp", "Reservar mesa por WhatsApp"], "Redes sociais": ["Social media", "Redes sociales"], "Fotos, novidades e promoções do Caxangá.": ["Photos, news and promotions from Caxangá.", "Fotos, novedades y promociones de Caxangá."], "Endereço": ["Address", "Dirección"], "Abrir no Google Maps": ["Open in Google Maps", "Abrir en Google Maps"], "Mapa do Restaurante Caxangá na Praia da Pipa": ["Map of Restaurante Caxangá on Pipa Beach", "Mapa del Restaurante Caxangá en la Playa de Pipa"], "Caxangá, o melhor da Pipa · Praia da Pipa, Tibau do Sul – RN": ["Caxangá, the best of Pipa · Pipa Beach, Tibau do Sul – RN", "Caxangá, lo mejor de Pipa · Playa de Pipa, Tibau do Sul – RN"]}, "WA": [["Hello! I'd like to book a table at Caxangá.", "¡Hola! Me gustaría reservar una mesa en Caxangá."], ["Hello! I'd like to book a table for New Year's Eve 2027 at Caxangá.", "¡Hola! Quiero reservar mesa para el Fin de Año 2027 en Caxangá."]]}, T=D.T, WA=D.WA, LANGS=['pt','en','es'], HL={pt:'pt-BR',en:'en',es:'es'};
+var items=[];
+function collect(){
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+    var p=n.parentNode&&n.parentNode.nodeName; if(p==='SCRIPT'||p==='STYLE')return NodeFilter.FILTER_REJECT;
+    return n.nodeValue.trim()&&T[n.nodeValue.trim()]?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+  var n; while((n=w.nextNode())){var v=n.nodeValue,k=v.trim();items.push({t:'n',el:n,k:k,lead:v.slice(0,v.indexOf(k)),trail:v.slice(v.indexOf(k)+k.length)})}
+  document.querySelectorAll('[alt],[aria-label],[title]').forEach(function(e){
+    if(e.closest('.lang'))return;
+    ['alt','aria-label','title'].forEach(function(a){var v=e.getAttribute(a);if(v&&T[v.trim()])items.push({t:'a',el:e,a:a,k:v.trim()})})});
+  items.push({t:'d',k:document.title.trim()});
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){
+    var h=a.getAttribute('href'),i=h.indexOf('?text=');if(i<0)return;
+    items.push({t:'w',el:a,base:h.slice(0,i),orig:h,which:decodeURIComponent(h.slice(i+6)).indexOf('Réveillon')>-1?1:0})});
+}
+function pick(k,l){return l==='pt'?k:T[k][LANGS.indexOf(l)-1]}
+function apply(l){
+  items.forEach(function(it){
+    if(it.t==='n')it.el.nodeValue=it.lead+pick(it.k,l)+it.trail;
+    else if(it.t==='a')it.el.setAttribute(it.a,pick(it.k,l));
+    else if(it.t==='d')document.title=pick(it.k,l);
+    else if(it.t==='w')it.el.setAttribute('href',l==='pt'?it.orig:it.base+'?text='+encodeURIComponent(WA[it.which][LANGS.indexOf(l)-1]));
+  });
+  document.documentElement.setAttribute('lang',HL[l]);
+  document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false')});
+  try{localStorage.setItem('caxanga-lang',l)}catch(e){}
+}
+collect();
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.lang)})});
+var saved=null;try{saved=localStorage.getItem('caxanga-lang')}catch(e){}
+var nav=(navigator.language||'pt').slice(0,2).toLowerCase();
+var start=LANGS.indexOf(saved)>-1?saved:(nav==='en'||nav==='es'?nav:'pt');
+if(start!=='pt')apply(start);
+})();
+</script>
+<script>
+(function(){var c=document.getElementById('ambCar');if(!c)return;
+document.getElementById('ambNx').onclick=function(){c.scrollBy({left:360,behavior:'smooth'})};
+document.getElementById('ambPv').onclick=function(){c.scrollBy({left:-360,behavior:'smooth'})};
+var down=false,sx=0,sl=0;
+c.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=c.scrollLeft;c.classList.add('drag')});
+window.addEventListener('pointermove',function(e){if(down)c.scrollLeft=sl-(e.clientX-sx)});
+window.addEventListener('pointerup',function(){if(!down)return;down=false;c.classList.remove('drag')});
+})();
+</script>
+</body>
+</html>
